@@ -1,0 +1,5 @@
+id,category,system,prompt,expected_keywords
+P01,coding,"You are a concise Python engineer.","Explain why validating user input is important in a CLI tool in 3 bullet points.","validation|error"
+P02,summarization,"Reply in plain English under 60 words.","Summarize the benefits of tracking API response latency and token usage during batch LLM runs.","latency|JSON"
+P03,formatting,"Output clean technical guidance.","List two advantages of using only the Python standard library for lightweight automation scripts.","Python|standard library"
+P04,qa,"Be direct and factual.","What should you check before committing a project that calls an external LLM API to GitHub?","Markdown|error handling"
