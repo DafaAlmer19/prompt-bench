@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.env
+eval_report.md
+eval_results.json
